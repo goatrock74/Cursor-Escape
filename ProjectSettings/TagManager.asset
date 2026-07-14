@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Background
+  - Trap
+  - BackBackground
+  - Jump
+  - JumpPlus
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - BackBackground
+  - Water
+  - UI
+  - 
+  - Enemy
+  - 
+  - Player
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Back
+    uniqueID: 3026616219
+    locked: 0
+  - name: 2
+    uniqueID: 1534557141
+    locked: 0
+  - name: 1
+    uniqueID: 3985788089
+    locked: 0
+  - name: 0
+    uniqueID: 2034837591
+    locked: 0
+  - name: taril
+    uniqueID: 2179281639
+    locked: 0
+  - name: Player
+    uniqueID: 781730471
+    locked: 0
+  - name: middle
+    uniqueID: 387346117
+    locked: 0
+  - name: front
+    uniqueID: 2531623749
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Layer 1
